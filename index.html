@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Fame Survivor</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f0f14;
+      color: #d4d4d8;
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      border-bottom: 2px solid #4f46e5;
+      padding: 40px 20px 30px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 2rem; color: #a5b4fc; letter-spacing: 1px; }
+    header p  { margin-top: 6px; font-size: 0.9rem; color: #6b7280; }
+
+    .lang-toggle {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin: 28px auto 0;
+    }
+    .lang-toggle button {
+      padding: 8px 22px;
+      border: 1px solid #4f46e5;
+      border-radius: 20px;
+      background: transparent;
+      color: #a5b4fc;
+      cursor: pointer;
+      font-size: 0.85rem;
+      transition: background 0.2s;
+    }
+    .lang-toggle button.active,
+    .lang-toggle button:hover { background: #4f46e5; color: #fff; }
+
+    main { max-width: 760px; margin: 40px auto 0; }
+
+    .lang { display: none; }
+    .lang.active { display: block; }
+
+    h2 {
+      color: #818cf8;
+      font-size: 1.2rem;
+      margin: 36px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #1e1e2e;
+    }
+
+    p, li { font-size: 0.96rem; margin-bottom: 10px; }
+    ul { padding-left: 22px; margin-bottom: 10px; }
+    li { margin-bottom: 4px; }
+
+    a { color: #818cf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .highlight {
+      background: #1e1e2e;
+      border-left: 3px solid #4f46e5;
+      padding: 14px 18px;
+      border-radius: 4px;
+      margin: 14px 0;
+      font-size: 0.93rem;
+    }
+
+    .updated {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #4b5563;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🎮 Fame Survivor</h1>
+  <p>Privacy Policy · Política de Privacidad</p>
+  <div class="lang-toggle">
+    <button id="btn-es" class="active" onclick="setLang('es')">Español</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- =================== ESPAÑOL =================== -->
+  <div id="lang-es" class="lang active">
+
+    <h2>1. Información general</h2>
+    <p>
+      Esta política de privacidad describe cómo <strong>Fame Survivor</strong>
+      (en adelante "el Juego") gestiona la información del usuario.
+      El Juego es operado por un desarrollador independiente.
+    </p>
+    <div class="highlight">
+      El Juego no recopila, almacena ni transmite datos personales identificables
+      propios. Toda la información guardada localmente (puntuación máxima,
+      preferencia de idioma) permanece únicamente en el dispositivo del usuario.
+    </div>
+
+    <h2>2. Datos guardados localmente</h2>
+    <ul>
+      <li><strong>Puntuación máxima (high score)</strong> — almacenada en el dispositivo mediante PlayerPrefs. No se envía a ningún servidor.</li>
+      <li><strong>Preferencia de idioma</strong> — almacenada localmente. No se envía a ningún servidor.</li>
+      <li><strong>Consentimiento de privacidad</strong> — tu elección (aceptar/rechazar anuncios personalizados) se guarda localmente.</li>
+    </ul>
+
+    <h2>3. Publicidad (Unity Ads)</h2>
+    <p>
+      El Juego muestra anuncios a través de <strong>Unity Ads</strong>
+      (Unity Technologies, Inc.), un servicio de terceros.
+      Unity Ads puede recopilar ciertos datos para servir anuncios:
+    </p>
+    <ul>
+      <li>Identificador de publicidad del dispositivo (Google Advertising ID)</li>
+      <li>Modelo de dispositivo y versión del sistema operativo</li>
+      <li>Dirección IP (para geolocalización aproximada)</li>
+      <li>Información sobre las interacciones con los anuncios</li>
+    </ul>
+    <p>
+      Si has <strong>rechazado</strong> el consentimiento en el Juego, Unity Ads
+      mostrará anuncios no personalizados y no utilizará tu ID de publicidad
+      para fines de segmentación conductual.
+    </p>
+    <p>
+      Para más información sobre las prácticas de privacidad de Unity Technologies,
+      consulta su política:
+      <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">
+        unity.com/legal/privacy-policy
+      </a>
+    </p>
+    <p>
+      Puedes optar por no recibir anuncios personalizados en cualquier momento
+      desactivando el ID de publicidad en la configuración de tu dispositivo Android:
+      <em>Ajustes → Google → Anuncios → Inhabilitar personalización de anuncios</em>.
+    </p>
+
+    <h2>4. Derechos RGPD (usuarios de la UE/EEE)</h2>
+    <p>Si resides en la Unión Europea o el Espacio Económico Europeo, tienes derecho a:</p>
+    <ul>
+      <li>Acceder a los datos que se han recopilado sobre ti</li>
+      <li>Solicitar la corrección o eliminación de tus datos</li>
+      <li>Retirar tu consentimiento en cualquier momento</li>
+      <li>Presentar una reclamación ante la autoridad de protección de datos de tu país</li>
+    </ul>
+    <p>
+      Dado que el Juego no recopila datos personales propios, el ejercicio de estos
+      derechos respecto a los datos de anuncios debe dirigirse directamente a Unity Technologies.
+    </p>
+
+    <h2>5. Derechos CCPA (residentes de California)</h2>
+    <p>
+      Los residentes de California pueden solicitar información sobre los datos
+      personales compartidos con terceros con fines publicitarios.
+      Para optar por no participar, desactiva el ID de publicidad en tu dispositivo
+      o contacta a Unity Technologies directamente.
+    </p>
+
+    <h2>6. Privacidad de menores</h2>
+    <p>
+      El Juego no está dirigido a menores de 13 años. No recopilamos
+      conscientemente información personal de niños menores de 13 años.
+      Si eres padre/tutor y crees que tu hijo ha proporcionado información personal,
+      contáctanos para eliminarla.
+    </p>
+
+    <h2>7. Cambios en esta política</h2>
+    <p>
+      Podemos actualizar esta política ocasionalmente. Los cambios se publicarán
+      en esta misma página con una nueva fecha de actualización.
+      El uso continuado del Juego tras los cambios implica la aceptación de la
+      nueva política.
+    </p>
+
+    <h2>8. Contacto</h2>
+    <p>
+      Si tienes preguntas sobre esta política de privacidad, puedes contactarnos en:<br/>
+      <a href="mailto:jorgenidegger1139@gmail.com">jorgenidegger1139@gmail.com</a>
+    </p>
+
+  </div><!-- /lang-es -->
+
+
+  <!-- =================== ENGLISH =================== -->
+  <div id="lang-en" class="lang">
+
+    <h2>1. General Information</h2>
+    <p>
+      This privacy policy describes how <strong>Fame Survivor</strong>
+      (the "Game") handles user information.
+      The Game is operated by an independent developer.
+    </p>
+    <div class="highlight">
+      The Game does not collect, store, or transmit any personally identifiable
+      data of its own. All information saved locally (high score, language
+      preference) remains solely on the user's device.
+    </div>
+
+    <h2>2. Locally Stored Data</h2>
+    <ul>
+      <li><strong>High Score</strong> — stored on-device via PlayerPrefs. Never sent to any server.</li>
+      <li><strong>Language preference</strong> — stored locally. Never sent to any server.</li>
+      <li><strong>Privacy consent choice</strong> — your accept/reject decision is stored locally.</li>
+    </ul>
+
+    <h2>3. Advertising (Unity Ads)</h2>
+    <p>
+      The Game displays advertisements through <strong>Unity Ads</strong>
+      (Unity Technologies, Inc.), a third-party service.
+      Unity Ads may collect certain data to serve ads:
+    </p>
+    <ul>
+      <li>Device advertising identifier (Google Advertising ID)</li>
+      <li>Device model and operating system version</li>
+      <li>IP address (for approximate geolocation)</li>
+      <li>Ad interaction data</li>
+    </ul>
+    <p>
+      If you <strong>declined</strong> consent in the Game, Unity Ads will show
+      non-personalized ads and will not use your advertising ID for behavioral
+      targeting.
+    </p>
+    <p>
+      For more information about Unity Technologies' privacy practices, see their
+      policy:
+      <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">
+        unity.com/legal/privacy-policy
+      </a>
+    </p>
+    <p>
+      You can opt out of personalized ads at any time by disabling your Advertising
+      ID in your Android device settings:
+      <em>Settings → Google → Ads → Opt out of Ads Personalization</em>.
+    </p>
+
+    <h2>4. GDPR Rights (EU/EEA Users)</h2>
+    <p>If you reside in the European Union or European Economic Area, you have the right to:</p>
+    <ul>
+      <li>Access data collected about you</li>
+      <li>Request correction or deletion of your data</li>
+      <li>Withdraw your consent at any time</li>
+      <li>Lodge a complaint with your local data protection authority</li>
+    </ul>
+    <p>
+      Since the Game does not collect personal data itself, exercising these rights
+      regarding advertising data must be directed to Unity Technologies.
+    </p>
+
+    <h2>5. CCPA Rights (California Residents)</h2>
+    <p>
+      California residents may request information about personal data shared with
+      third parties for advertising purposes. To opt out, disable your advertising
+      ID on your device or contact Unity Technologies directly.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      The Game is not directed to children under 13. We do not knowingly collect
+      personal information from children under 13. If you are a parent or guardian
+      and believe your child has provided personal information, contact us so we
+      can delete it.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      We may update this policy from time to time. Changes will be posted on this
+      page with an updated date. Continued use of the Game after changes constitutes
+      acceptance of the new policy.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>
+      If you have questions about this privacy policy, contact us at:<br/>
+      <a href="mailto:jorgenidegger1139@gmail.com">jorgenidegger1139@gmail.com</a>
+    </p>
+
+  </div><!-- /lang-en -->
+
+  <p class="updated">Last updated · Última actualización: June 2, 2026</p>
+
+</main>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.lang').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-toggle button').forEach(btn => btn.classList.remove('active'));
+    document.getElementById('lang-' + lang).classList.add('active');
+    document.getElementById('btn-' + lang).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
